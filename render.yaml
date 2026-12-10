@@ -1,0 +1,12 @@
+services:
+  - type: web
+    name: moonpage-scraper
+    env: python
+    buildCommand: pip install -r requirements.txt && playwright install chromium
+    startCommand: python -m uvicorn main:app --host 0.0.0.0 --port $PORT
+    autoDeploy: true
+    plan: free
+    healthCheckPath: /health
+    envVars:
+      - key: PLAYWRIGHT_BROWSERS_PATH
+        value: /opt/render/.cache/ms-playwright

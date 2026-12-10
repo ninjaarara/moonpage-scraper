@@ -1,0 +1,10 @@
+# Render deployment
+.env
+*.log
+__pycache__/
+*.pyc
+
+# Playwright cache (Render handles this)
+.pytest_cache/
+.coverage
+htmlcov/
