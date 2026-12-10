@@ -10,4 +10,4 @@ services:
     healthCheckPath: /health
     envVars:
       - key: PLAYWRIGHT_BROWSERS_PATH
-        value: /opt/render/.cache/ms-playwright
+        value: /opt/render/project/src/.playwright
